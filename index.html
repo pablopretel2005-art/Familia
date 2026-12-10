@@ -52,6 +52,9 @@ body.bloqueada{overflow:hidden}
 /* Cabecera y secciones */
 .top{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:6px;min-height:60px}
 .brand{font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.con-casa{display:flex;align-items:baseline;gap:7px}
+.casa{width:20px;height:20px;flex:none}
+.casa .puerta{fill:var(--bg)}
 .status{font-size:13px;color:var(--muted);white-space:nowrap}
 .top .icon-btn{margin-left:auto}
 .icon-btn{width:44px;height:44px;border:0;background:transparent;border-radius:var(--r);display:grid;place-items:center;padding:0;flex:none}
@@ -591,7 +594,7 @@ details.plegable>summary .i{transition:transform 180ms var(--ease-out)}
 </defs></svg>
 
 <header class="wrap top">
-  <h1 class="brand">Familia</h1>
+  <h1 class="brand con-casa"><svg class="casa" viewBox="25 27 50 50" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M26 50 L50 28 L74 50 V76 H26 Z"/><rect class="puerta" x="44" y="60" width="12" height="17"/></svg>Familia</h1>
   <nav class="nav" aria-label="Secciones"><div class="nav-in">
     <a href="#calendario" data-tab="calendario"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg><span>Calendario</span></a>
     <a href="#cuentas" data-tab="cuentas"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg><span>Cuentas</span></a>
